@@ -34,3 +34,31 @@ The end result will look like this:
 ![PIR Motion Sensor and Raspberry Pi 2 wired](https://qumcgq-bn1305.files.1drv.com/y3pYlyZTU0iqv5rD2DjE7dBApUWuf_cnYP-yjhuN7VroXotY0Oek5mdRsey0R6InVVs7rZigmJ2-GWkOkcD9AV-sAqHOQEt6q1BqT1Mm28l3qB4ifcz29N0KrUDYQLdHCRVrPcIaGH51tgkeupQnyctJFH7iVRhhjLvxm2ezZGkYcw/Diag%203.jpg?psid=1)
 
 
+## Stalls Setup
+
+You'll need to set-up 3 stalls (could be 3 bowls in a table also):
+
+![Stalls Setup](https://qumcgq-bn1305.files.1drv.com/y3pSdqX_ly4O8iKAgzwa8cBvuBuafAiuiJIQYhNFKmL-sRbanuADvl-se4Qr4F2E5VzR-qsYporxUh3dLZ73xBMOOzO0pfrRtYkFxOcRXasklI8rKhJnjLMKUx3v0MwjeidEuOpK5brm8smEOMdDhVi5t4ooIW0kNlVwEDMhuFOq2M/Diag%205.jpg?psid=1)
+
+**Notes:**
+
+* Cameras need to be adjusted to capture people's faces
+* You'll need to have 3 lines
+* You'll need to use a router to connect the Raspberry Pi's to the internet (or you could use the Oficial Raspberry Pi 2 wireless dongle).
+
+This is how the project works:
+
+![Project Flow Diagram](https://qumcgq-bn1305.files.1drv.com/y3pl8bAEjpqrN9gkz9yMU9vnWRfGK8KuhQkgJQtU_ZiEzkZu1cc0ewM09I12tu6J_vyDCcjh5BzsugfRP23d9hxpXLTIo4VOGpNUTPiDp3ioMubHqVMuD3BDgvUO-_JyuYhtGWmulvugB_jXgTxnLga2Mj9iHAgWoM5ROh-YeCgaac/Diag%206.jpg?psid=1)
+
+## Technologies
+
+The following diagram describes the Technologies being used in the project:
+
+![IoT Solution and Technologies](https://qumcgq-bn1305.files.1drv.com/y3pXopqFHXZ1mKZ8o8W8SxuHMUsa3-JpElNnLDgO2lpRnlNyLRaQ2Cj1LhQgcc49sYy5wPWCofvi_d6kVJWVjEO8c3iPvSRhnkatys1Mc0L7hi7ikpu31mHHRTKo_1y7ru0Iy_3LTAk_WOSdK1kOzn99POwFiQfLcjfxKtpLtQos0A/Diag%207.jpg?psid=1)
+
+**Note:** We're leveraging on Project Oxford to guess peoples age and sex (https://www.projectoxford.ai/face)
+
+##Appendix
+
+* Raspberry Pi 2 Supported Micro SD Cards: http://www.raspberry-pi.co.uk/2012/06/07/compatible-sd-cards/
+
