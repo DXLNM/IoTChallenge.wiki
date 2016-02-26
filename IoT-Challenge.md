@@ -1,18 +1,18 @@
-Welcome to the IoTChallenge wiki!
+Welcome to the IoT Challenge wiki!
 
-## List of Materials:
+## List of Materials (You don't have to setup 3, just one can be used for demonstration :
 
-* 3 x Raspberry Pi model B (optional with case): http://www.amazon.com/gp/product/B00T87CSAG?psc=1&redirect=true&ref_=oh_aui_detailpage_o03_s00
+* 3 x Raspberry Pi model B (optional with case): http://www.amazon.com/gp/product/B00T87CSAG
 
 * 3 x micro-Sd cards (16,32 or 64 gb): http://www.amazon.com/Samsung-Class-Adapter-MB-MP64DA-AM/dp/B00IVPU7AO/
 
-* 3 x PIR Motion Sensor Detectors: http://www.amazon.com/gp/product/B00FDPO9B8?psc=1&redirect=true&ref_=oh_aui_detailpage_o00_s00
+* 3 x PIR Motion Sensor Detectors: http://www.amazon.com/gp/product/B00FDPO9B8
 
-* 9 x Female - Female Jumper cables: http://www.amazon.com/40pcs-Female-2-54mm-Jumper-2x40pcs/dp/B00GSE2S98/ref=pd_sim_23_7?ie=UTF8&refRID=19F21NYS7Y9YFJP6JA57
+* 9 x Female - Female Jumper cables: http://www.amazon.com/40pcs-Female-2-54mm-Jumper-2x40pcs/dp/B00GSE2S98/
 
 * 3 x Power Supply 5v (could be your phone charger :) : http://www.amazon.com/Micro-Charger-Raspberry-Pi-Devices/dp/B00GU45MJ4
 
-* 3 x USB Camera (We used Microsoft´s LifeCam HD Cameras): http://www.amazon.com/Microsoft-LifeCam-Cinema-720p-Webcam/dp/B009CPC6QA/ref=sr_1_3?s=pc&ie=UTF8&qid=1443410511&sr=1-3&keywords=microsoft+usb+hd+camera
+* 3 x USB Camera (We used Microsoft´s LifeCam HD Cameras): http://www.amazon.com/Microsoft-LifeCam-Cinema-720p-Webcam/dp/B009CPC6QA/
 
 
 ## PIR Motion Sensor and Raspberry Pi 2 wiring diagram:
